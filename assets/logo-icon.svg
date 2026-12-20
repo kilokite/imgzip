@@ -1,0 +1,83 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="icon-shadow" x="-12%" y="-12%" width="128%" height="132%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="4" stdDeviation="3.5" flood-color="#14223B" flood-opacity="0.18"/>
+    </filter>
+    <clipPath id="icon-photo-clip">
+      <rect x="-94" y="-68" width="188" height="122" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <!-- Unified die-cut sticker backing for stacked photo cards -->
+  <g id="icon-sticker-thickness" transform="translate(7 14)" filter="url(#icon-shadow)" fill="#8CD2FF" stroke="#8CD2FF" stroke-width="38" stroke-linejoin="round">
+    <rect x="-108" y="-84" width="216" height="168" rx="26" transform="translate(220 226) rotate(-18)"/>
+    <rect x="-116" y="-90" width="232" height="180" rx="28" transform="translate(256 250) rotate(-7)"/>
+  </g>
+
+  <g id="icon-sticker-white-cut" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="38" stroke-linejoin="round">
+    <rect x="-108" y="-84" width="216" height="168" rx="26" transform="translate(220 226) rotate(-18)"/>
+    <rect x="-116" y="-90" width="232" height="180" rx="28" transform="translate(256 250) rotate(-7)"/>
+  </g>
+
+  <!-- Back photo frame (coral-pink peeking behind to signify multi-frame photo sequence) -->
+  <g transform="translate(220 226) rotate(-18)">
+    <rect x="-108" y="-84" width="216" height="168" rx="26" fill="#FFA2CE"/>
+    <rect x="-86" y="-62" width="172" height="112" rx="15" fill="#FFE6F2"/>
+  </g>
+
+  <!-- Front hero photo frame (vibrant electric azure & sky cyan with clipped mountain + sun) -->
+  <g transform="translate(256 250) rotate(-7)">
+    <rect x="-116" y="-90" width="232" height="180" rx="28" fill="#107BFF"/>
+    <rect x="-94" y="-68" width="188" height="122" rx="16" fill="#E6F7FF"/>
+    <g clip-path="url(#icon-photo-clip)">
+      <path d="M-98 58 L-32 -12 Q-21 -23 -10 -12 L32 30 L54 8 Q64 -2 74 8 L98 32 L98 58 Z" fill="#107BFF"/>
+      <path d="M-98 58 L-32 -12 Q-21 -23 -10 -12 L46 58 Z" fill="#66C6FF"/>
+      <circle cx="48" cy="-30" r="19" fill="#FFE092" stroke="#1472EB" stroke-width="4.5"/>
+    </g>
+    <!-- Sequence indicator dots along bottom frame bar -->
+    <circle cx="-24" cy="72" r="5.5" fill="#FFFFFF"/>
+    <circle cx="0" cy="72" r="5.5" fill="#66C6FF"/>
+    <circle cx="24" cy="72" r="5.5" fill="#66C6FF"/>
+  </g>
+
+  <!-- Sweeping zipper track + chunky Butter-Yellow Zipper Pull-Tab across bottom-right -->
+  <g id="icon-zipper">
+    <path d="M168 372 C232 400 292 356 342 366" transform="translate(5 8)" fill="none" stroke="#8CD2FF" stroke-width="24" stroke-linecap="round"/>
+    <path d="M168 372 C232 400 292 356 342 366" fill="none" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round"/>
+    <path d="M168 372 C232 400 292 356 342 366" fill="none" stroke="#66C6FF" stroke-width="10" stroke-linecap="round"/>
+    <path d="M168 372 C232 400 292 356 342 366" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-dasharray="6.5 10" stroke-linecap="round"/>
+    <rect x="157" y="362" width="20" height="20" rx="4" transform="rotate(-12 167 372)" fill="#107BFF" stroke="#FFFFFF" stroke-width="5.5"/>
+
+    <!-- Butter-yellow zipper pull tab (circle-crop safe!) -->
+    <g transform="translate(358 366) rotate(-20)">
+      <g transform="translate(5 8)">
+        <rect x="-21" y="-22" width="35" height="44" rx="11" fill="#8CD2FF" stroke="#8CD2FF" stroke-width="16" stroke-linejoin="round"/>
+        <path d="M12 -18 L62 -23 C73 -23 78 -13 78 0 C78 13 73 23 62 23 L12 18 Z" fill="#8CD2FF" stroke="#8CD2FF" stroke-width="16" stroke-linejoin="round"/>
+      </g>
+      <rect x="-21" y="-22" width="35" height="44" rx="11" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="16" stroke-linejoin="round"/>
+      <path d="M12 -18 L62 -23 C73 -23 78 -13 78 0 C78 13 73 23 62 23 L12 18 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="16" stroke-linejoin="round"/>
+      <rect x="-21" y="-22" width="35" height="44" rx="11" fill="#107BFF"/>
+      <rect x="-11" y="-11" width="14" height="22" rx="4.5" fill="#66C6FF"/>
+      <path d="M10 -16 L60 -21 C70 -21 75 -11.5 75 0 C75 11.5 70 21 60 21 L10 16 Z" fill="#FFE092" stroke="#1472EB" stroke-width="4.5" stroke-linejoin="round"/>
+      <line x1="10" y1="-9" x2="10" y2="9" stroke="#1472EB" stroke-width="4.5" stroke-linecap="round"/>
+      <rect x="38" y="-8" width="21" height="16" rx="7.5" fill="#FFFFFF" stroke="#1472EB" stroke-width="4"/>
+    </g>
+  </g>
+
+  <!-- Signature 4-point sparkles -->
+  <g>
+      <path d="M398 84Q408.26 111.74 436 122Q408.26 132.26 398 160Q387.74 132.26 360 122Q387.74 111.74 398 84Z" transform="translate(5 8)" fill="#8CD2FF" stroke="#8CD2FF" stroke-width="16" stroke-linejoin="round"/>
+      <path d="M398 84Q408.26 111.74 436 122Q408.26 132.26 398 160Q387.74 132.26 360 122Q387.74 111.74 398 84Z" fill="#107BFF" stroke="#FFFFFF" stroke-width="16" stroke-linejoin="round"/>
+      <path d="M398 84Q408.26 111.74 436 122Q408.26 132.26 398 160Q387.74 132.26 360 122Q387.74 111.74 398 84Z" fill="#107BFF"/>
+    </g>
+  <g>
+      <path d="M106 352Q112.48 369.52 130 376Q112.48 382.48 106 400Q99.52 382.48 82 376Q99.52 369.52 106 352Z" transform="translate(4 7)" fill="#8CD2FF" stroke="#8CD2FF" stroke-width="13" stroke-linejoin="round"/>
+      <path d="M106 352Q112.48 369.52 130 376Q112.48 382.48 106 400Q99.52 382.48 82 376Q99.52 369.52 106 352Z" fill="#FFE092" stroke="#FFFFFF" stroke-width="13" stroke-linejoin="round"/>
+      <path d="M106 352Q112.48 369.52 130 376Q112.48 382.48 106 400Q99.52 382.48 82 376Q99.52 369.52 106 352Z" fill="#FFE092"/>
+    </g>
+  <g>
+      <path d="M122 109Q126.59 121.41 139 126Q126.59 130.59 122 143Q117.41 130.59 105 126Q117.41 121.41 122 109Z" transform="translate(3 6)" fill="#8CD2FF" stroke="#8CD2FF" stroke-width="11" stroke-linejoin="round"/>
+      <path d="M122 109Q126.59 121.41 139 126Q126.59 130.59 122 143Q117.41 130.59 105 126Q117.41 121.41 122 109Z" fill="#83DED1" stroke="#FFFFFF" stroke-width="11" stroke-linejoin="round"/>
+      <path d="M122 109Q126.59 121.41 139 126Q126.59 130.59 122 143Q117.41 130.59 105 126Q117.41 121.41 122 109Z" fill="#83DED1"/>
+    </g>
+</svg>

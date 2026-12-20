@@ -1,0 +1,16 @@
+# Rust build artifacts
+/target
+**/*.rs.bk
+
+# Node / NAPI-RS artifacts
+node_modules/
+packages/node/dist/
+packages/node/*.node
+packages/node/npm/
+packages/node/coverage/
+
+# Test / benchmark temp files
+*.imgz
+*.tmp
+.DS_Store
+Thumbs.db

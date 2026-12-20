@@ -1,0 +1,54 @@
+{
+  "name": "imgzip",
+  "version": "0.1.0",
+  "description": "High-ratio video-based archive compression for continuous photo sequences (native Rust + AV1 SDK for Node.js)",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "*.node",
+    "README.md"
+  ],
+  "napi": {
+    "binaryName": "imgzip",
+    "packageName": "imgzip",
+    "targets": [
+      "x86_64-pc-windows-msvc",
+      "aarch64-pc-windows-msvc",
+      "x86_64-apple-darwin",
+      "aarch64-apple-darwin",
+      "x86_64-unknown-linux-gnu",
+      "aarch64-unknown-linux-gnu"
+    ]
+  },
+  "engines": {
+    "node": ">= 18"
+  },
+  "scripts": {
+    "artifacts": "napi artifacts",
+    "build": "napi build --platform --release",
+    "build:debug": "napi build --platform",
+    "prepublishOnly": "napi prepublish -t npm",
+    "test": "node --test test/*.test.mjs test/*.test.cjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "image",
+    "photo",
+    "compression",
+    "av1",
+    "archive",
+    "exif",
+    "timelapse",
+    "burst",
+    "napi",
+    "rust"
+  ],
+  "license": "MIT OR Apache-2.0",
+  "devDependencies": {
+    "@napi-rs/cli": "^3.12.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  }
+}

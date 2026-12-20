@@ -1,0 +1,30 @@
+[package]
+name = "imgzip-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description = "Core library for imgzip: inter-frame AV1 & lossless compression for continuous photo archives"
+
+[features]
+default = ["asm"]
+asm = ["rav1e/asm"]
+
+[dependencies]
+blake3.workspace = true
+crc32fast.workspace = true
+image.workspace = true
+img-parts.workspace = true
+rav1d-safe.workspace = true
+rav1e.workspace = true
+rayon.workspace = true
+rmp-serde.workspace = true
+serde.workspace = true
+thiserror.workspace = true
+walkdir.workspace = true
+yuv.workspace = true
+zstd.workspace = true
+
+[dev-dependencies]
+tempfile = "3"
