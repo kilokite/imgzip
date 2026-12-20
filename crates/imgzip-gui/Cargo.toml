@@ -1,0 +1,24 @@
+[package]
+name = "imgzip-gui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description = "JetBrains Islands-styled GPUI desktop archive manager for imgzip (.imgz)"
+
+[[bin]]
+name = "imgzip-gui"
+path = "src/main.rs"
+
+[features]
+default = ["asm"]
+asm = ["imgzip-core/asm"]
+
+[dependencies]
+chrono = "0.4"
+gpui-kit = "1.0"
+image.workspace = true
+imgzip-core = { path = "../imgzip-core", default-features = false }
+rfd = "0.18"
+smallvec = "1.15"

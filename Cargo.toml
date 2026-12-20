@@ -3,6 +3,7 @@ resolver = "2"
 members = [
     "crates/imgzip-core",
     "crates/imgzip-cli",
+    "crates/imgzip-gui",
     "packages/node",
 ]
 

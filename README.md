@@ -60,11 +60,33 @@
 imgzip/
 ├── crates/
 │   ├── imgzip-core/     # Rust 核心压缩/解压引擎（可复用于任何语言 SDK）
-│   └── imgzip-cli/      # 跨平台命令行工具 `imgzip`
+│   ├── imgzip-cli/      # 跨平台命令行工具 `imgzip`
+│   └── imgzip-gui/      # 基于 GPUI 的 IntelliJ IDEA Islands 风格桌面归档管理器
 ├── packages/
 │   └── node/            # Node.js / TypeScript 原生 SDK（NAPI-RS v3）
 └── docs/
     └── FORMAT.md        # `.imgz` v1 二进制容器规范
+```
+
+---
+
+## 桌面图形界面（GPUI · IntelliJ IDEA Islands 风格）
+
+`crates/imgzip-gui` 使用 Zed 的 GPU 加速框架 **GPUI**（`gpui-kit`）实现了类似 **IntelliJ IDEA New UI (Islands Dark / Islands Light)** 的桌面照片压缩归档软件，提供：
+
+- **Islands 浮动岛布局**：统一顶部标题栏（项目徽章 + JetBrains Run Widget）、左右工具条带、可拖拽调节的三栏浮动圆角岛（归档目录树 / 分桶分块、主文件列表/网格与打包工作台、实时 GPU 照片预览与压缩比统计）及底部任务控制台；
+- **完整压缩/解压工作流**：支持拖放 `.imgz` 文件打开、拖放照片文件夹直接打包、5 档预设（`Fast`/`Balanced`/`High`/`Ultra`/`Lossless`）、GOP/色度/画质/Smart Sort/EXIF 配置、批量解压、单图随机提取、CRC32 完整性校验；
+- **一键体验模式**：点击欢迎页「一键生成演示归档」或带 `--demo` 参数启动，自动合成 18 张多目录（含 Alpha 透明通道）测试帧并打包展示。
+
+```bash
+# 推荐以 release 模式启动（开启 AVX2 汇编加速，AV1 编解码速度提升数十倍）
+cargo run -p imgzip-gui --release
+
+# 启动并自动生成打开演示 .imgz 归档
+cargo run -p imgzip-gui --release -- --demo
+
+# 直接打开指定归档或照片文件夹
+cargo run -p imgzip-gui --release -- ./burst.imgz
 ```
 
 ---
